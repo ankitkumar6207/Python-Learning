@@ -1,0 +1,140 @@
+Set 1---------------
+Previous Project details/Experience to related to QA
+insert data from one table to another table directly
+different types of joins available sql
+full outer join and query about full outer join
+where does python and sql comes into ETL?
+code to fetch api using python
+try exception
+how to call multiple APIs Sessions
+Database connections in python
+word ladder game (BFS problem. approach changes during implementation based on interviewer questions.) (use direct recursion).
+
+
+Set 2----------
+1. Self introduction
+2. Project related questions
+3. Python code to build db connection and fetch some data and compare it with other data fetched from another database.
+4. SQL joins, asked to write queries on joins.
+5. Database indexing types
+6. Read and process huge file with multithreading
+7. What are asynchronous tasks
+8. How will you optimize API performance
+
+Set 3---------------------
+
+1. Output of following code. 
+     a = "Srinivas"
+     a + 'Bathula'
+     print(a)
+2. ShallowCopy vs. DeepCopy
+3.  Python Decorator
+4. Generators vs Iterators
+5. GIL
+6. Coding Question:
+Create a small system to demonstrate inheritance and caching.
+Make a base class that represents an item with a name and a value,
+and a describe() method that returns a simple string about the item.
+Then create two subclasses:
+
+one that uses super() to extend the base description,
+and one that overrides the description completely without using super().
+
+Write a very simple caching decorator that remembers a function’s result
+based on its input list and prints “Cache: HIT” or “Cache: MISS”
+each time the function is called.
+Use this decorator on a function that takes a list of items and
+returns their descriptions.
+Also create:
+a dictionary comprehension mapping each item’s name to its value,
+and a one‑line lambda that produces labels like "name(value)" for each item.
+
+Call the decorated function twice with the same item list and print:
+the first output list, the name→value map, the labels list,
+and the second (cached) output.
+Expected Output (example):
+Cache: MISS
+Descriptions: ['Apple...', 'GoldenApple...', 'Book...']
+Value map: {'Apple': 10, 'GoldenApple': 25, 'Book': 5}
+Labels: ['Apple(10)', 'GoldenApple(25)', 'Book(5)']
+Cache: HIT
+Descriptions (cached): ['Apple...', 'GoldenApple...', 'Book...']
+
+Set 4------
+
+Self introduction
+Project specific questions(Around  8 Questions)
+Inheritance Program 
+Polymorphism and encapsulation
+Sort 2,1,0,1,2,0 without using builtin functions
+
+Set 5--------
+
+1) Self Introduction and about experience
+2) What are generators
+3) What is difference between mutable and immutable objects
+4) What are generators
+5) What are decorators
+6) What are context managers
+7) Explain middleware in Django
+8) Explain about migration process in Django
+9) What is ORM in Django and why it is used
+
+Set 6-------------------
+
+1.self intro with work flow
+2.different types of joins and explain
+3.consider 2 tables residence table and housing table having is there a gas connection, having common residence_id, from find details of residents have gas connection. which join to be used.
+4.about pandas and numpy
+5.how to use lamba function and asked an example
+6.difference between django and flask
+7.django and flask examples to be used in real life scenarios
+8.how to initialize flask
+9.how to run flask application
+10.most common errors in using flask
+11.different data types
+12.explain tuple
+13.what is immutable and mutable
+14.can objects be used inside tuple.
+15.i told yes for previous qn so asked to write code for that
+16.if  tuple is created which similar data type can be used to make it mutable
+asked whether i know oops concepts, but didnt ask qns on that
+17.explain oops concept with example of any 2 (code to be written for 2 oops concepts)
+ 18.create a class which behaves as a dictionary using key value pairs.
+19.define a function with sorted list and a number as argument and return the index of the number in the list.
+20.explain multithreading (no code)
+
+Set-7---------------------
+
+Introduction 
+What was your day 2 day responsibilities in your project?
+Suppose suddenly you observe a slowdown or crash in a production application. What will be the steps you take?
+Pseudo code to remove duplicate elements from a list and dictionary?
+Let suppose the too many list elements, which does not fits into memory. How can you work with this kind of list?
+When you start an application in fastapi, which file it reads first?
+You are allocated with a requirement which is completely new for you. How do you organise your work to get the requirement done?
+
+
+Set-8---------------
+
+Introduction 
+Difference between for and while loop
+Explain about any challenging situation faced during your last project.
+What are new technologies you are learning?
+Any AI tools being used in your last project?
+What is Lambda function?
+What are args and kwargs?
+You are given a task, but you are not familiar with the requirements. So how do you break it down before implementing?
+Given a list of numbers. Find out even numbers from the list using Lambda function and list comprehension.
+What are unit test and integration test and why they are required?
+Did you work for Bank of America earlier?
+
+Set-9-----------
+
+String manipulation logic
+Dict as a key of dict
+Dict to string
+Context manager
+Design pattern - factory
+Flatten nested list with condition
+String char as key and occurrence as value

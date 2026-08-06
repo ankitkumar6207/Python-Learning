@@ -1,0 +1,94 @@
+Python is a high-level programming language known for its simplicity and 
+readability.
+
+Python was created by Guido van Rossum in 1991
+
+Python is Dynamically Typed Example
+In Python there is no declaration of a variable, just an assignment statement.
+x = 8 # here x is a integer
+x = "Python by Rishabh Mishra" # here x is a string
+print(type(x)) # you can check the type of x
+
+comments ; # can be used in python for commeting the texts
+run in terminal : python filename.py 
+
+Python Code Execution Steps 
+ 
+1. Lexical Analysis: The interpreter breaks down the code into smaller parts 
+called tokens, identifying words, numbers, symbols, and punctuation.
+
+2. Syntax Parsing: It checks the structure of the code to ensure it follows the 
+rules of Python syntax. If there are any errors, like missing parentheses or 
+incorrect indentation, it stops and shows a SyntaxError.
+
+3. Bytecode Generation: Once the code is validated, the interpreter translates 
+it into a simpler set of instructions called bytecode. This bytecode is easier 
+for the computer to understand and execute.
+
+4. Execution by PVM: The Python Virtual Machine (PVM) takes the bytecode 
+and runs it step by step. It follows the instructions and performs calculations, 
+assigns values to variables, and executes functions.
+
+5. Error Handling and Output: If there are any errors during execution, like 
+trying to divide by zero or accessing a variable that doesn't exist, the 
+interpreter raises an exception. If the code runs without errors, it displays 
+any output, such as printed messages or returned values, to the user.
+
+
+
+Interpreter vs Compiler 
+Interpreter 
+>An interpreter translates and 
+executes a source code line by line 
+as the code runs.
+>Execution: Line by line. 
+>Speed: Slower execution because 
+it translates each line on the fly.
+>Debugging: Easier to debug as it 
+stops at the first error encountered.
+>Examples: Python, Ruby, 
+
+Compiler
+A compiler translates the entire code 
+into machine code before the 
+program runs.
+
+Execution: Entire program at once.
+
+Speed: Faster execution because it 
+translates the entire program at once.
+
+Debugging: Harder to debug 
+because errors are reported after the 
+entire code is compiled
+JavaScript, and PHP. Examples: C, C++, Java, and Go.
+
+
+PythonLevel = "Beginner" # pascal case
+pythonLevel = "Beginner" # camel case
+pythonlevel = "Beginner" # flat case
+python_level = "Beginner" # Snake case
+
+
+
+Types of Conditional Statements
+There are 5 types of conditional statements in Python:
+1. 'if' Statement
+2. 'if-else' statement
+3. 'if-elif-else' statement
+4. Nested 'if else' statement
+5. Conditional Expressions (Ternary Operator)
+ternary operator
+Syntax:
+value_if_true if condition else value_if_false
+Example:
+age = 16
+status = "Adult" if age >= 18 else "Minor"
+print(status)
+
+
+
+import keyword
+keyword.kwlist
+
+PEDMAS - BODMAS (Precendence rule while evaulating expressions)

@@ -1,0 +1,57 @@
+>> agentic ai: 
+
+llm is build to get information , gyaan only 
+
+if you add this information with action then that is agents 
+
+charactersticks of agents 
+. Autonomy (giving freedom to the agent to decide by their ownself)
+  it will decide that it should ask the user or to llm, if it is taking some code and running it ide then it will do that 
+. planning, iteration and feedback 
+. coordination (sometime)
+
+
+may be we will use multiple agents, suppose some agents are good at something like planning, some agents are good at coding 
+
+so one agents if it perform planning then it will move control to another agents which is good at coding and so on and this is called agent coordination 
+maybe somtime you need to bypass some agents and directly jump to other agents directly
+
+>> agents : it works with llm behind the scene.
+components of agent 
+1. it needs atleast one llm 
+2. memory 
+3. Tool or toolbox or functions
+      create_notion_page(data)
+
+with the help of nlp the agents will do the any work wheather you do it in any format 
+
+like: if you write , create a notion page , do a notion page , i would like to have a notion page 
+
+so when we create a notion tool to create it and again you ask to do the same thing to agents it is having memory so it will decide that it needs to call edit notion page not create page 
+
+we have alot of tools in an agents 
+
+
+ >> agentic work flow 
+
+ generative ai 
+> creates content 
+
+agentic ai 
+> decision making and execution(using tools)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
