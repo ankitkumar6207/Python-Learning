@@ -1,11 +1,13 @@
-nums = [1,2,3,4]
 
-flag = True
+lst = [1,0,2,0,5,3,0]
+result = []
+count = 0
 
-for i in range(0,len(nums)-1):
+for i in lst:
+    if i != 0:
+        result.append(i)
+    else:
+        count += 1
+result.append([0]*count)
 
-    if nums[i] > nums[i+1]:
-        flag = False
-        break
-
-print(flag)
+print(result)

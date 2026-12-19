@@ -22,3 +22,4 @@ for word in s.split():
         freq[word] = 1
 
 print(freq)
+

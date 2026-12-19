@@ -1,0 +1,10 @@
+-> self Intro 
+1. Initial project (work which i did , and more about athena ptt , the plateform and architecture of it)
+2. Fastapi with pydentic module code to add data validation on api endpoints
+3. api dependency question (if api 2 is dependent upon api 1 and api 1 is failing then what should be approach to solve this kind of problems as a developer)
+4. how do we debug any problem which occurs while developing any feature.
+5. Decorator with code explanation 
+6. List comprehension with code explanation 
+7. types of arguments in python , and arbitary arguments (*args and **kwargs)
+8. what is cloud computing and basic about aws.
+9. gen ai project talk regarding tcs ai friday hacathon , gen ai knowledge , docker and CI/CD.

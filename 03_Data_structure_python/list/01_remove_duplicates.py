@@ -12,7 +12,7 @@ for i in lst:
 print(result)
 
 
-# method 2 using dictkeys 
+# method 2 using dict.fromkeys 
 lst = [1, 2, 3, 2, 4, 5, 1, 6]
 
 result = list(dict.fromkeys(lst))

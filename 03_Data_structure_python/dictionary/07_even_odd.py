@@ -14,12 +14,6 @@ print(result)
 # method 2 
 lst=list(range(1,9))
 
-result={
-
-a:b
-
-for a,b in zip(lst[::2],lst[1::2])
-
-}
+result={a:b for a,b in zip(lst[::2],lst[1::2])}
 
 print(result)

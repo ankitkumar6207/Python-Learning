@@ -3,7 +3,6 @@
 
 #Recursive Function
 def factorial(n=0):
-    """Calculates the factorial of a non-negative integer  """
     # Base case: if n is 0, the factorial is 1
     if n == 0:
         return 1

@@ -4,6 +4,7 @@ user_list = input("Enter items separated by spaces: ").split()
 print(user_list)  
 # Output: ['apple', 'banana', 'cherry']
 
+
 #2. List Separated by Commas
 # User enters: red,blue,green
 color_list = input("Enter colors separated by commas: ").split(",")
@@ -24,6 +25,8 @@ print(my_list)
 num_list = list(map(int, input("Enter numbers separated by spaces: ").split()))
 print(num_list)  
 # Output: [4, 5, 6]
+
+
 
 #5.Using List Comprehension (Recommended
 # User enters: 10 20 30

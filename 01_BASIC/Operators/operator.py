@@ -30,6 +30,6 @@ NOT, AND, OR Logical NOT, Logical AND, Logical OR
 # S – Subtraction
 
 
-# 1 Arithmetic Opperator 
+
 
 

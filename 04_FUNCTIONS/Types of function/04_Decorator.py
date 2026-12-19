@@ -6,6 +6,8 @@
 # decorator is atype of higher order function 
 
 
+
+# decorator chaining 
 '''
 In Python, when multiple decorators are applied to a single function, the sequence of application and execution follows a specific, consistent order: 
 
@@ -62,31 +64,60 @@ hello()
 
 
 
-# 2. decorator with arguments 
-def my_decorator(func):
+# Timing decorator 
+import time
+def timer(func):
     def wrapper(*args, **kwargs):
-        print("Before function")
+        start = time.time()
         result = func(*args, **kwargs)
-        print("After function")
+        end = time.time()
+        print(f"Execution Time: {end-start:.4f}")
         return result
     return wrapper
+@timer
+def square():
+    total = 0
+    for i in range(1000000):
+        total += i*i
+    return total
+square()
 
 
-@my_decorator
-def add(a, b):
-    return a+b 
-print(add(3,4))
+#property with decorator 
+class Circle:
+    def __init__(self, radius):
+        self.radius = radius
+    @property
+    def area(self):
+        return 3.14 * self.radius * self.radius
+c = Circle(5)
+print(c.area)
 
 
-@my_decorator
-def introduce(name, age, city):
-    print(f"My name is {name}, I am {age} years old and I live in {city}")
+
+import time 
+def decorator(func):
+    def wrapper(*args,**kwargs):
+        print("before calculation")
+        start = time.time()
+        print(start)
+        res = func(*args,**kwargs)
+        end = time.time()
+        print(end)
+        print(f"after calculation time is {end - start:.2f}")
+        return res 
+    return wrapper 
+
+@decorator
+def calculate():
+    total = 0 
+    for i in range(10000000):
+        total+= i * 2
+    print(total)
+    return total 
+calculate()
 
 
-add(10, 20)
-
-
-introduce("Ankit", 23, "Bangalore")
 
 
 

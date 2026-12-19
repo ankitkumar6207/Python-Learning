@@ -50,7 +50,7 @@ students = [
     ("Amit", 95)
 ]
 
-result = sorted(students, key=lambda x: x[0])
+result = sorted(students, key=lambda x: x[1])
 print(result)
 
 students.sort(key=lambda x: x[1])

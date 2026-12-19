@@ -19,3 +19,4 @@ print(second)
 lst = [10,4,20,15,8]
 
 print(sorted(set(lst))[-2])
+

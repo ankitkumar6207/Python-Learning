@@ -20,7 +20,7 @@ class Sports:
 class Result(Student, Sports):
     def __init__(self, name, game):
         super().__init__(name)
-        Sports.__init__(self, game)
+        Sports.__init__(self,game)
 
     def show(self):
         super().show_student()

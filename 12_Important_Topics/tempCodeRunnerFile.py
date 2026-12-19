@@ -1,14 +1,10 @@
-class Dog:
-    def sound(self):
-        print("Bark")
+class Hello:
+    name = "Ankit"
+    id = 23 
 
-dog = Dog()
-dog.sound()
-
-# output : Bark 
-
-def new_sound(self):
-    print("Meow")
-
-Dog.sound = new_sound
-dog.sound() # Meow 
+obj = Hello()
+obj.location = "Benglore"
+print(obj.location)
+print(obj.__dict__)
+print(Hello.__dir__)
+print(dir(Hello))

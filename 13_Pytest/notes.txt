@@ -1,0 +1,88 @@
+there are multiple ways to write test in python , including unit test, (pyunit)
+but its syntax is not intuitive and little complex to write test cases in unit test , hence we use pytest to perform testing in python
+
+
+pip install pytest 
+pip install pytest-mock
+
+assertion is used to tell us that something is true or false
+assert some condition 
+if condition is true means test case passed if false then test cases failed 
+
+
+types of testing:
+>> unit test : is the smallest type of test and its typically testing one very small component of the code. we do unit testing to assure that expected outcome or result from a small unit of code.
+
+ex : function, class, method
+
+
+>> we write unit test to:
+  cover majority of the code 
+  ensure that all of the small component are working as they should be if we 
+  do get an error : we can isolate where it comes from 
+
+
+integration test, system test, end to end test 
+
+
+
+test driven development : means you write test before you write code
+ex : leetcode questions : test cases already written , we need towrite code to pass those test cases 
+
+while writing condition try to include all the EDGE CASES which can arrise 
+empty input, all the possibilities , weird input
+
+it is good practise to give discription while writing the test cases, completely optional 
+
+whenever we are trying to test new functinality or module try to create new function to test that 
+
+and these tests are independent tests 
+
+
+>>Fixture : fixture is something like we can run before every single test 
+ its like setup step
+ see the fixture example 
+
+usually used with classes, because for each test i want fresh instance because if i will use only instance for all the tests then it will create issue with others and we dont want that , we want to run all the tests should run independentely 
+
+
+>> fixture (teardown) : usually used when we perform testing with funciton where db is used 
+after instance creation every time it should be deleted or any change in file or something should be performed after instance creation we use teardown thing 
+
+>> parameterized testing : 
+lets suppose you are writing a code to check prime number but it is difficult to write assert statement for multiple test cases so we use parameterized decorator to give a list of values then pass that value into assertion directly 
+
+we use it when we have many repeatative test to check 
+
+>> mocks : very important concept
+for sometime we write code there's a part of code that relies on something thats not active in testing environment , ex : some backend api or any link 
+but we dont want to hit the api jus to test the code or frontend , so i will create a mock or fake version of that dependency that return some fake data so we can simply test the frontend without calling the backend api
+
+whenever we perfrom unit testing that must be independent to anything , it should depend upon any other thing 
+so whenever you will test any function containing an api it will give error because the api is somewhere else 
+api could fail if it is down but i dont want that it should impact the test of the particular code , it should be independent of any external things
+
+
+we need to see if various mocks that you've set up were either called or not called.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

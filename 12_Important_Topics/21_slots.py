@@ -1,4 +1,4 @@
-# __slots__ is a special feature in Python that restricts which attributes an object can have and reduces memory usage by preventing the creation of an instance __dict__. it is used for memory optimisation.
+# __slots__ is a special feature in Python that restricts creation of new attributes of class ,  which attributes an object can have and reduces memory usage by preventing the creation of an instance __dict__. it is used for memory optimisation.
 
 class Hello:
     name = "Ankit"
@@ -8,8 +8,8 @@ obj = Hello()
 obj.location = "Benglore"
 print(obj.location)
 print(obj.__dict__)
-print(obj.__dir__)
-print(dir(obj)) #it will print everthing about the object, how many attributes are there and all method , like dunder method, method
+print(Hello.__dir__)
+print(dir(Hello)) #it will print everthing about the object, how many attributes are there and all method , like dunder method, method
 
 # it will add this location attribute 
 
